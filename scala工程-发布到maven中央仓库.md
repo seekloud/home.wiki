@@ -4,15 +4,15 @@
     2. 配置build.sbt文件;
     3. 生成pgp
 2. 发布到sonatype;
-  1. 注册sonatype账号，发issue;
-  2. issue被成功处理后，在sbt中操作publish artifacts;
-  3. 在stage reposity上检查artifacts是否正确;
-  4. [close] stage repository;
-  5. [release] stage repository; （10-30分钟分钟后，从stage repositories 消失，去了repositories的release库）
-  6. 如果是第一次release，就去issue那里留言，要求同步;
-  7. 然后就是等待了
-  8. https://search.maven.org/上大概2-6小时候可以搜索到；
-  9. http://mvnrepository.com/ 上，大概20-40小时后可以搜索到；
+    1. 注册sonatype账号，发issue;
+    2. issue被成功处理后，在sbt中操作publish artifacts;
+    3. 在stage reposity上检查artifacts是否正确;
+    4. [close] stage repository;
+    5. [release] stage repository; （10-30分钟分钟后，从stage repositories 消失，去了repositories的release库）
+    6. 如果是第一次release，就去issue那里留言，要求同步;
+    7. 然后就是等待了
+    8. https://search.maven.org/上大概2-6小时候可以搜索到；
+    9. http://mvnrepository.com/ 上，大概20-40小时后可以搜索到；
 
 
 #### 用到的链接:
