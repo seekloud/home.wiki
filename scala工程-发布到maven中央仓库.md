@@ -1,8 +1,8 @@
 ### 发布一共分为两个阶段：
 1. 工程配置, 
-  1. 添加sbt插件, 
-  2. 配置build.sbt文件;
-  3. 生成pgp
+    1. 添加sbt插件, 
+    2. 配置build.sbt文件;
+    3. 生成pgp
 2. 发布到sonatype;
   1. 注册sonatype账号，发issue;
   2. issue被成功处理后，在sbt中操作publish artifacts;
