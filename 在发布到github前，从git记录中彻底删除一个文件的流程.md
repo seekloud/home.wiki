@@ -13,3 +13,11 @@
 9. （可选）把不包含敏感信息的application.conf添加回工程中，进行提交；  
 
 
+参考：
+https://help.github.com/articles/removing-sensitive-data-from-a-repository/  
+https://rtyley.github.io/bfg-repo-cleaner/  
+
+
+
+
+
