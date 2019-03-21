@@ -7,7 +7,8 @@
 - 切到工程目录下
 - 输入命令：
    >git pull [远端源名称] [远端分支]:[本地分支] --allow-unrelated-histories
-  eg：
+
+  example：
    >git pull github_new master:dev-3.0-github --allow-unrelated-histories
 - 执行完以上命令后，即可成功merge两个分支。
 
