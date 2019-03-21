@@ -12,6 +12,7 @@
 
   示例：
    >git pull github_new master:dev-3.0-github --allow-unrelated-histories
+
   示例说明：
    >github_new：远端源github的名称
    >master：github的master分支，merge的目标分支。
