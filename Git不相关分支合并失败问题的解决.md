@@ -14,9 +14,9 @@
    >git pull github_new master:dev-3.0-github --allow-unrelated-histories
 
   示例说明：
-   >github_new：远端源github的名称
-   >master：github的master分支，merge的目标分支。
-   >dev-3.0-github：本地开发分支，需要把该分支代码merge到github的master分支
+   - github_new：远端源github的名称
+   - master：github的master分支，merge的目标分支。
+   - dev-3.0-github：本地开发分支，需要把该分支代码merge到github的master分支
 - 执行完以上命令后，即可成功merge两个分支。
 
 
