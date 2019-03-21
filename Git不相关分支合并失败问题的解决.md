@@ -6,9 +6,9 @@
 
 - 切到工程目录下
 - 输入命令：
-   ==git pull [远端源名称] [远端分支]:[本地分支] --allow-unrelated-histories==
+   >git pull [远端源名称] [远端分支]:[本地分支] --allow-unrelated-histories
 - eg：
-   ==git pull github_new master:dev-3.0-github --allow-unrelated-histories==
+   >git pull github_new master:dev-3.0-github --allow-unrelated-histories
 
 
 
